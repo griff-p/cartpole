@@ -1,0 +1,28 @@
+ 
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+env_isaaclab/
+*.egg-info/
+dist/
+build/
+
+# Training outputs
+logs/
+*.pt
+*.pth
+checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
